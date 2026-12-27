@@ -1,0 +1,11 @@
+pandas
+psycopg2-binary
+ollama
+pydantic
+sentence-transformers
+chromadb
+scikit-learn
+statsmodels
+fastapi
+uvicorn
+pyyaml

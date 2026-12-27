@@ -1,0 +1,50 @@
+# effective_to is an exclusive boundary; null means the version remains open.
+rules:
+  - rule_id: R1_seeding_share
+    versions:
+      - version: 1
+        effective_from: 2023-04-01
+        effective_to: 2025-01-01
+        path: rules/R1_seeding_share/v1.md
+      - version: 2
+        effective_from: 2025-01-01
+        effective_to: null
+        path: rules/R1_seeding_share/v2.md
+  - rule_id: R2_review_threshold
+    versions:
+      - version: 1
+        effective_from: 2023-04-01
+        effective_to: 2024-10-01
+        path: rules/R2_review_threshold/v1.md
+      - version: 2
+        effective_from: 2024-10-01
+        effective_to: null
+        path: rules/R2_review_threshold/v2.md
+  - rule_id: R3_monthly_count
+    versions:
+      - version: 1
+        effective_from: 2023-04-01
+        effective_to: 2024-04-01
+        path: rules/R3_monthly_count/v1.md
+      - version: 2
+        effective_from: 2024-04-01
+        effective_to: null
+        path: rules/R3_monthly_count/v2.md
+  - rule_id: R4_sc_share
+    versions:
+      - version: 1
+        effective_from: 2023-04-01
+        effective_to: null
+        path: rules/R4_sc_share/v1.md
+  - rule_id: R5_age_eligibility
+    versions:
+      - version: 1
+        effective_from: 2023-04-01
+        effective_to: null
+        path: rules/R5_age_eligibility/v1.md
+  - rule_id: R6_missing_district
+    versions:
+      - version: 1
+        effective_from: 2023-04-01
+        effective_to: null
+        path: rules/R6_missing_district/v1.md
